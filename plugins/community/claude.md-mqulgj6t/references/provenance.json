@@ -1,0 +1,19 @@
+{
+  "candidateId": "7138ac5d-682e-4bf8-b4b2-8cbe1bef56d2",
+  "projectId": "d495aad5-093f-4177-9e0f-9d8aec0f7055",
+  "runId": "888c1f1f-ae30-4fc2-9eb1-18d7dccd06a7",
+  "conversationId": "43636827-9f9b-4c2e-a34e-8cc941d67f75",
+  "provenance": {
+    "summary": "Detected from CLAUDE.md after a successful run.",
+    "detectedAt": 1782457861075
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "CLAUDE.md",
+      "label": "CLAUDE.md",
+      "size": 31675,
+      "copied": true
+    }
+  ]
+}
